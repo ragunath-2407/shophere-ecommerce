@@ -1,0 +1,8 @@
+{
+  "name": "SHOPHERE",
+  "description": "Everything You Love. One Place. A curated full-stack e-commerce marketplace featuring electronics, fashion, home essentials, and precision accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
